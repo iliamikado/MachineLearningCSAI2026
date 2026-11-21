@@ -1,0 +1,24 @@
+type: edu
+custom_name: 2. Variance of Sum
+files:
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: .task.py
+    visible: false
+    learner_created: false
+  - name: task.py
+    visible: true
+    learner_created: false
+  - name: xinputs.npz
+    visible: true
+    is_binary: true
+    learner_created: false
+  - name: state.npz
+    visible: true
+    learner_created: true
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 02 Nov 2026 07:49:41 UTC"
+record: -1

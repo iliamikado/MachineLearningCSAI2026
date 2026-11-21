@@ -1,0 +1,12 @@
+# Local Python environment
+.venv/
+
+# JetBrains IDE metadata
+.idea/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
