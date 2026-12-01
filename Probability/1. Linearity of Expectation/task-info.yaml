@@ -1,5 +1,4 @@
 type: edu
-custom_name: 1. Linearity of Expectation
 files:
   - name: tests/test_task.py
     visible: false
@@ -18,7 +17,4 @@ files:
     visible: true
     learner_created: true
 status: Solved
-feedback:
-  message: Congratulations!
-  time: "Mon, 02 Nov 2026 07:38:59 UTC"
 record: -1

@@ -12,7 +12,7 @@ def _():
     import marimo as mo
     from pathlib import Path
 
-    sys.path.append(str(Path(__file__).resolve().parents[2]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
     import utils
 
@@ -27,7 +27,6 @@ def _():
     # returns something defined if the marker block below is stripped
     # (student-facing task.py); the real value is only ever set inside it.
     ORDERED_CARDS = None
-
 
     CARDS = utils.cards.load_ordering_cards()
     get_order, set_order = utils.cards.init_ordering_state(mo, CARDS)
